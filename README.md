@@ -7,7 +7,7 @@
 **GitHub Repository:** [ArogyaArth](https://github.com/pradhansanskruti/ArogyaArth-AI-Healthcare-Cost-Intelligence)
 
 **Deployment URL:**
-[https://arogya-arth-ai-healthcare-cost-inte.vercel.app/]
+https://arogya-arth-ai-healthcare-cost-inte.vercel.app/
 
 ---
 
