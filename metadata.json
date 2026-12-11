@@ -1,0 +1,8 @@
+{
+  "name": "ArogyaArth",
+  "description": "Interactive data observatory and household financial risk simulator examining rising healthcare costs and out-of-pocket expenditure (OOPE) across India.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

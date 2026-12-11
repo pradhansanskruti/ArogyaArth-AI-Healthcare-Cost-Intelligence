@@ -1,0 +1,101 @@
+Patient_ID,Age_Group,Department,Hospital_Type,Admission_Type,Treatment_Category,Medicine_Cost_INR,Diagnostic_Cost_INR,Room_Charges_INR,Procedure_Charges_INR,Total_Hospital_Bill_INR,Insurance_Covered_INR,Patient_Paid_OOPE_INR
+SYN001,0-17,Gynaecology,Private,IPD,Antenatal care,17102,14424,9131,13390,54047,40535,13512
+SYN002,66+,General Medicine,Private,OPD,Respiratory illness,3626,3326,0,1408,8360,4180,4180
+SYN003,51-65,Cardiology,Private,OPD,Cardiac admission,2892,5882,0,1040,9814,2454,7360
+SYN004,18-35,Neurology,Public,IPD,Neurology admission,4879,6222,2236,381,13718,0,13718
+SYN005,36-50,Gynaecology,Public,IPD,Gynaecological procedure,4500,1642,2109,6948,15199,0,15199
+SYN006,36-50,Nephrology,Private,IPD,Dialysis session,8313,30670,8248,17836,65067,16267,48800
+SYN007,51-65,Paediatrics,Public,OPD,Paediatric admission,793,1580,0,234,2607,0,2607
+SYN008,51-65,General Medicine,Public,IPD,Diabetes review,8286,7265,2061,4415,22027,0,22027
+SYN009,36-50,General Medicine,Private,OPD,Diabetes review,816,3895,0,2011,6722,3361,3361
+SYN010,36-50,Nephrology,Private,OPD,Kidney evaluation,4430,1308,0,967,6705,6034,671
+SYN011,18-35,Cardiology,Private,OPD,Angiography,2237,3411,0,441,6089,4567,1522
+SYN012,18-35,Gynaecology,Private,IPD,Gynaecological procedure,9552,2111,993,1638,14294,10720,3574
+SYN013,51-65,Nephrology,Private,OPD,Renal admission,1109,2629,0,1561,5299,1325,3974
+SYN014,0-17,Cardiology,Private,OPD,Cardiac admission,1530,3407,0,6058,10995,9896,1099
+SYN015,51-65,Gynaecology,Private,IPD,Antenatal care,18798,20841,4201,13410,57250,0,57250
+SYN016,18-35,Neurology,Private,OPD,Neurology consultation,3734,3022,0,1914,8670,7803,867
+SYN017,51-65,Gynaecology,Private,OPD,Antenatal care,1060,3045,0,331,4436,0,4436
+SYN018,18-35,Orthopaedics,Private,OPD,Joint pain evaluation,3142,979,0,2371,6492,3246,3246
+SYN019,18-35,General Medicine,Public,OPD,Fever/infection,1415,1476,0,494,3385,3046,339
+SYN020,36-50,Nephrology,Public,OPD,Dialysis session,2139,1751,0,1037,4927,2464,2463
+SYN021,36-50,Nephrology,Private,OPD,Renal admission,3899,2362,0,995,7256,5442,1814
+SYN022,0-17,Paediatrics,Private,OPD,Childhood infection,3163,3459,0,416,7038,5278,1760
+SYN023,66+,Gynaecology,Public,OPD,Antenatal care,2112,663,0,396,3171,1586,1585
+SYN024,18-35,Orthopaedics,Public,IPD,Fracture care,3269,11925,2850,2540,20584,10292,10292
+SYN025,36-50,Cardiology,Public,OPD,Angiography,325,2330,0,1667,4322,3890,432
+SYN026,18-35,Gynaecology,Public,IPD,Antenatal care,6427,1005,3466,2930,13828,3457,10371
+SYN027,66+,General Medicine,Public,OPD,Diabetes review,2059,687,0,53,2799,2099,700
+SYN028,66+,General Medicine,Private,OPD,Fever/infection,679,1223,0,981,2883,2162,721
+SYN029,0-17,Neurology,Private,OPD,Neurology consultation,1197,1379,0,977,3553,2665,888
+SYN030,36-50,General Medicine,Private,IPD,Fever/infection,11273,6437,8086,14632,40428,30321,10107
+SYN031,36-50,Gynaecology,Private,OPD,Gynaecological procedure,4210,4873,0,1053,10136,5068,5068
+SYN032,0-17,Gynaecology,Public,OPD,Delivery,3627,2682,0,1678,7987,3994,3993
+SYN033,36-50,General Medicine,Private,OPD,Fever/infection,4364,1152,0,3265,8781,6586,2195
+SYN034,51-65,Nephrology,Public,OPD,Kidney evaluation,449,708,0,1338,2495,0,2495
+SYN035,36-50,Nephrology,Private,IPD,Renal admission,15142,4461,3499,16858,39960,29970,9990
+SYN036,18-35,Paediatrics,Private,OPD,Vaccination/consultation,4478,3806,0,2942,11226,0,11226
+SYN037,51-65,General Medicine,Private,OPD,Respiratory illness,1774,1758,0,3231,6763,6087,676
+SYN038,0-17,General Medicine,Private,OPD,Fever/infection,2661,399,0,2481,5541,0,5541
+SYN039,36-50,General Medicine,Private,IPD,Fever/infection,19822,9328,9209,9178,47537,42783,4754
+SYN040,18-35,Paediatrics,Private,OPD,Paediatric admission,1446,3320,0,1999,6765,3382,3383
+SYN041,51-65,General Medicine,Private,OPD,Respiratory illness,906,801,0,181,1888,1699,189
+SYN042,51-65,General Medicine,Public,IPD,Fever/infection,11027,7545,3501,5483,27556,20667,6889
+SYN043,66+,General Medicine,Private,OPD,Diabetes review,3834,2475,0,2744,9053,4526,4527
+SYN044,36-50,Cardiology,Private,OPD,Angiography,2916,1393,0,1183,5492,1373,4119
+SYN045,18-35,Orthopaedics,Private,IPD,Joint pain evaluation,19089,24746,6276,16676,66787,33394,33393
+SYN046,51-65,Orthopaedics,Private,IPD,Joint pain evaluation,16172,15074,4981,13941,50168,12542,37626
+SYN047,66+,Gynaecology,Private,IPD,Gynaecological procedure,21710,4784,8912,11180,46586,0,46586
+SYN048,66+,Gynaecology,Private,IPD,Delivery,9818,10258,13487,13319,46882,35162,11720
+SYN049,36-50,Paediatrics,Public,OPD,Vaccination/consultation,336,358,0,874,1568,0,1568
+SYN050,36-50,Nephrology,Private,OPD,Kidney evaluation,3410,3890,0,3220,10520,5260,5260
+SYN051,0-17,Oncology,Public,OPD,Oncology admission,2923,615,0,1475,5013,2506,2507
+SYN052,66+,Gynaecology,Private,OPD,Gynaecological procedure,3768,3883,0,2220,9871,2468,7403
+SYN053,66+,Cardiology,Private,OPD,ECG/heart evaluation,2720,2358,0,2581,7659,5744,1915
+SYN054,36-50,Nephrology,Public,IPD,Kidney evaluation,2643,5161,2927,8618,19349,14512,4837
+SYN055,18-35,Neurology,Private,IPD,Neurology admission,15849,13244,5501,587,35181,0,35181
+SYN056,36-50,Orthopaedics,Public,OPD,Joint replacement,1521,2054,0,36,3611,3250,361
+SYN057,66+,Paediatrics,Private,IPD,Childhood infection,16832,8496,7280,15230,47838,0,47838
+SYN058,66+,Neurology,Private,IPD,MRI/neurology workup,4477,22661,270,4472,31880,0,31880
+SYN059,51-65,Gynaecology,Private,IPD,Antenatal care,21512,2438,46,98,24094,0,24094
+SYN060,0-17,Oncology,Public,OPD,Chemotherapy,1870,1653,0,1345,4868,4381,487
+SYN061,18-35,Gynaecology,Private,IPD,Gynaecological procedure,3432,4336,1164,12688,21620,16215,5405
+SYN062,51-65,Oncology,Public,OPD,Cancer consultation,341,579,0,26,946,710,236
+SYN063,51-65,Neurology,Private,OPD,Neurology consultation,517,499,0,766,1782,1336,446
+SYN064,66+,General Medicine,Private,OPD,Respiratory illness,2867,2455,0,1900,7222,3611,3611
+SYN065,18-35,Nephrology,Private,IPD,Renal admission,11299,15683,5028,12734,44744,22372,22372
+SYN066,36-50,Neurology,Private,OPD,Neurology admission,2116,907,0,417,3440,0,3440
+SYN067,51-65,Cardiology,Private,OPD,Cardiac admission,5297,8757,0,2593,16647,8324,8323
+SYN068,36-50,Cardiology,Private,OPD,Cardiac admission,1159,4577,0,2986,8722,0,8722
+SYN069,51-65,Nephrology,Private,IPD,Kidney evaluation,16073,16629,2958,4477,40137,20068,20069
+SYN070,36-50,Orthopaedics,Private,OPD,Joint replacement,6719,6771,0,3517,17007,15306,1701
+SYN071,18-35,Nephrology,Private,IPD,Renal admission,13400,22022,3593,8990,48005,0,48005
+SYN072,18-35,General Medicine,Public,OPD,Fever/infection,778,1243,0,290,2311,578,1733
+SYN073,36-50,Gynaecology,Private,IPD,Delivery,36747,34004,2583,7834,81168,0,81168
+SYN074,51-65,Orthopaedics,Public,IPD,Joint pain evaluation,5483,4395,3461,6005,19344,14508,4836
+SYN075,36-50,Orthopaedics,Private,OPD,Joint replacement,2404,4487,0,1031,7922,0,7922
+SYN076,66+,Paediatrics,Public,OPD,Childhood infection,1850,1612,0,237,3699,1850,1849
+SYN077,36-50,Orthopaedics,Private,IPD,Fracture care,11622,24013,1409,5574,42618,38356,4262
+SYN078,36-50,General Medicine,Private,OPD,Fever/infection,4482,3056,0,2531,10069,0,10069
+SYN079,51-65,Cardiology,Public,IPD,Angiography,5308,8608,3566,6664,24146,0,24146
+SYN080,36-50,Orthopaedics,Private,OPD,Joint replacement,6978,5034,0,4842,16854,15169,1685
+SYN081,18-35,Nephrology,Public,OPD,Dialysis session,2621,2042,0,1172,5835,2918,2917
+SYN082,18-35,General Medicine,Private,IPD,Diabetes review,15719,1768,3166,5756,26409,0,26409
+SYN083,36-50,Neurology,Private,OPD,Neurology consultation,2766,334,0,1454,4554,3416,1138
+SYN084,36-50,Oncology,Public,IPD,Chemotherapy,11079,9679,2922,7889,31569,23677,7892
+SYN085,51-65,Neurology,Public,IPD,Neurology consultation,2386,10241,1976,5673,20276,15207,5069
+SYN086,51-65,Neurology,Public,OPD,MRI/neurology workup,2102,1835,0,1069,5006,0,5006
+SYN087,66+,General Medicine,Public,OPD,Diabetes review,1890,1192,0,546,3628,1814,1814
+SYN088,51-65,Paediatrics,Private,OPD,Paediatric admission,1564,4646,0,1555,7765,0,7765
+SYN089,51-65,Orthopaedics,Private,OPD,Joint replacement,6390,6573,0,4138,17101,15391,1710
+SYN090,18-35,Gynaecology,Public,OPD,Delivery,783,2783,0,705,4271,0,4271
+SYN091,36-50,Nephrology,Private,OPD,Renal admission,3299,4509,0,2137,9945,0,9945
+SYN092,18-35,Paediatrics,Private,IPD,Paediatric admission,17357,15984,4201,7222,44764,11191,33573
+SYN093,51-65,Paediatrics,Private,OPD,Paediatric admission,1867,2296,0,2826,6989,6290,699
+SYN094,66+,Cardiology,Private,OPD,ECG/heart evaluation,2799,4321,0,2453,9573,4786,4787
+SYN095,36-50,Orthopaedics,Public,OPD,Joint pain evaluation,497,329,0,112,938,0,938
+SYN096,36-50,General Medicine,Private,IPD,Respiratory illness,9739,23244,8975,17513,59471,29736,29735
+SYN097,18-35,Cardiology,Public,OPD,Cardiac admission,3510,3950,0,925,8385,6289,2096
+SYN098,18-35,Oncology,Private,OPD,Cancer consultation,1698,1815,0,620,4133,3720,413
+SYN099,51-65,Cardiology,Private,IPD,ECG/heart evaluation,15802,12272,8054,8663,44791,40312,4479
+SYN100,18-35,Gynaecology,Public,IPD,Antenatal care,9110,2755,2523,2790,17178,12884,4294
