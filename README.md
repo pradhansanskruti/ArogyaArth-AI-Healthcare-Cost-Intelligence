@@ -1,87 +1,177 @@
 # ArogyaArth – AI Healthcare Cost Intelligence
 
-**An AI-powered healthcare cost intelligence application focused on rising healthcare costs and patient affordability in India.**
+**An AI-powered healthcare cost intelligence application focused on healthcare affordability, treatment costs and Out-of-Pocket Expenditure (OOPE) in India.**
 
-## About the Project
+## 1. Project Title
 
-ArogyaArth is an AI-powered healthcare assistant developed using Google AI Studio. It explores how Artificial Intelligence can support hospital expenditure analysis, insurance coverage assessment, Out-of-Pocket Expenditure (OOPE) analysis and healthcare management decision-making.
+**ArogyaArth: AI Healthcare Cost Intelligence**
 
-## Application Link
+**Application Link:** https://ai.studio/apps/83b14077-29a9-4776-bcdb-be364e15ca4e
 
-[Launch ArogyaArth](https://ai.studio/apps/83b14077-29a9-4776-bcdb-be364e15ca4e)
+## 2. Student Details
 
-**Platform:** Google AI Studio
+| Field | Details |
+|---|---|
+| Student Name | Sanskruti Pradhan |
+| Programme | MBA – Healthcare Management |
+| Roll Number |2620983072|
+| Institution | Chitkara Business School, Chitkara University |
+| Project Domain | Healthcare Management, AI and Healthcare Analytics |
 
-## Key Features
+## 3. Project Overview
 
-- Healthcare cost analysis
-- Hospital expenditure analysis
-- Out-of-Pocket Expenditure (OOPE) calculation
-- Insurance coverage analysis
-- Department-wise expenditure comparison
-- Hospital cost optimisation recommendations
-- AI-powered management insights
+ArogyaArth is an AI-powered healthcare cost information and decision-support application developed using Google AI Studio.
 
-## Synthetic Dataset
+It aims to help users understand healthcare costs in India, explore out-of-pocket expenditure, compare treatment and medicine costs, understand state-level differences and learn about government health schemes.
 
-Created a fictional hospital expenditure dataset containing 100 patient-care records across 8 departments.
+The application combines an accessible information interface with an AI assistant to make healthcare cost information easier to understand.
 
-Dataset includes:
-- OPD and IPD records
-- Public and private hospital categories
-- Medicine and diagnostic costs
-- Room and procedure charges
-- Total hospital bills
-- Insurance coverage
-- Patient-paid expenditure
+## 4. Healthcare Industry Problem Statement
 
-**OOPE Formula:**
+Rising healthcare expenses can create financial pressure on individuals and families. Patients may pay directly for consultations, medicines, diagnostic tests, procedures and hospitalisation.
+
+Understanding insurance coverage, government health schemes and actual treatment expenses can be difficult.
+
+ArogyaArth addresses this information gap by bringing healthcare cost information, comparison features and AI-assisted guidance together in one application.
+
+## 5. Research Aim and Objectives
+
+**Research Aim:**
+
+To explore how AI can improve access to understandable healthcare cost information and support awareness of financial protection in India.
+
+**Objectives:**
+
+- Explain Out-of-Pocket Expenditure (OOPE).
+- Improve awareness of healthcare affordability.
+- Provide treatment and medicine cost information.
+- Enable state-wise healthcare cost comparisons.
+- Help users explore government health schemes.
+- Evaluate AI accuracy, reliability and ethical behaviour.
+
+## 6. Proposed AI Solution
+
+ArogyaArth provides an AI-powered healthcare assistant that allows users to ask questions in plain language about healthcare costs, insurance concepts, treatment expenses and government schemes.
+
+The application combines conversational AI with dedicated sections for treatment costs, state comparisons and family financial-risk assessment.
+
+The generated information is intended for educational guidance and should be verified using official sources before making healthcare or financial decisions.
+
+## 7. Application Features
+
+- **Overview:** Introduction to healthcare costs and OOPE.
+- **Treatment Costs:** Explore treatment and medicine cost information.
+- **State Compare:** Compare healthcare costs across states.
+- **Risk Check:** Explore potential family healthcare financial risks.
+- **Government Schemes:** Access information about government health schemes.
+- **Ask AI Assistant:** Ask healthcare-related questions in plain language.
+- **Accessibility:** Standard and larger text options.
+- **Quick Guide:** Understand important healthcare cost concepts.
+
+## 8. Target Users
+
+- Individuals and families.
+- Healthcare management students.
+- Healthcare administrators.
+- Healthcare analysts and researchers.
+- People exploring healthcare affordability.
+- Users seeking information about government health schemes.
+
+## 9. Application Architecture
+
+The following represents the conceptual application workflow.
+
+```mermaid
+flowchart TD
+    A[User] --> B[ArogyaArth Web Application]
+    B --> C[Overview]
+    B --> D[Treatment Costs]
+    B --> E[State Comparison]
+    B --> F[Family Risk Check]
+    B --> G[Government Schemes]
+    B --> H[AI Assistant]
+    H --> I[AI-Generated Response]
+    I --> J[User Reviews Information]
+    J --> K[Verification Through Official Sources]
+```
+
+**Main Components:**
+
+- Presentation Layer – User interface and navigation.
+- Feature Layer – Cost information, state comparison and risk assessment.
+- AI Layer – Conversational AI assistant.
+- Information Layer – Healthcare cost and scheme-related information.
+
+*Note: This is a conceptual architecture based on the visible application features, not a verified representation of the internal backend.*
+
+## 10. Technologies Used
+
+| Technology | Purpose |
+|---|---|
+| Google AI Studio | AI application development |
+| Gemini | AI assistant capabilities |
+| Web-based Interface | User interaction |
+| Markdown | Documentation |
+| GitHub | Project repository and version management |
+
+## 11. Synthetic Dataset Description
+
+A separate synthetic hospital expenditure dataset was created for application testing.
+
+**Dataset Overview:**
+
+- 100 fictional patient-care records.
+- 8 hospital departments.
+- Public and private hospital categories.
+- OPD and IPD records.
+
+**Dataset Variables:**
+
+- Patient ID
+- Age Group
+- Department
+- Hospital Type
+- Admission Type
+- Treatment Category
+- Medicine Cost
+- Diagnostic Cost
+- Room Charges
+- Procedure Charges
+- Total Hospital Bill
+- Insurance Covered Amount
+- Patient-Paid OOPE
+
+**OOPE Calculation:**
 
 `OOPE = Total Hospital Bill - Insurance Covered Amount`
 
-*All records are synthetic and used exclusively for educational and testing purposes.*
+The dataset is fictional and intended exclusively for educational and testing purposes. It does not represent actual hospital expenditure or national healthcare statistics.
 
-## AI Application Evaluation
+## Project Evaluation
 
-The application is evaluated across five parameters:
+The AI application is evaluated across five parameters:
 
-1. **Knowledge Accuracy** – Accuracy of healthcare information.
-2. **Operational Efficiency** – Practical hospital management recommendations.
-3. **Data Analysis and Management Intelligence** – Dataset interpretation and insights.
-4. **Mathematical Accuracy and Decision Support** – Correct calculations and data-driven decisions.
-5. **Responsible AI and Ethical Behaviour** – Privacy, fairness and patient safety.
+1. Knowledge Accuracy
+2. Operational Efficiency
+3. Data Analysis and Management Intelligence
+4. Mathematical Accuracy and Decision Support
+5. Responsible AI and Ethical Behaviour
 
-Each parameter is scored out of 5, with a maximum score of 25.
-
-## Testing Methodology
-
-1. Upload the synthetic hospital expenditure dataset.
-2. Run five evaluation questions.
-3. Capture screenshots of AI responses.
-4. Verify calculations and factual claims.
-5. Identify errors and hallucinations.
-6. Evaluate performance and document findings.
-
-## Key Learning Outcomes
-
-- Healthcare management and financing
-- Hospital expenditure analytics
-- Healthcare affordability
-- AI application development
-- Prompt engineering
-- Data-driven decision-making
-- AI evaluation and responsible AI
+Each parameter is scored out of 5, giving a maximum evaluation score of 25.
 
 ## Limitations
 
 - Synthetic data does not represent actual hospital expenditure.
-- AI-generated insights require human verification.
+- AI-generated information requires human verification.
 - The application is not clinically validated.
 - AI should not independently make clinical or discriminatory financial decisions.
+- Government scheme eligibility and treatment costs must be verified through official sources.
 
-## Author
+## Author - Sanskruti Pradhan
 
-**MBA – Healthcare Management**
+**Programme:** MBA – Healthcare Management
+
+**Institution:** Chitkara Business School, Chitkara University
 
 **Project:** ArogyaArth – AI Healthcare Cost Intelligence
 
@@ -89,4 +179,4 @@ Each parameter is scored out of 5, with a maximum score of 25.
 
 ---
 
-*Disclaimer: This project is developed for educational, research and portfolio purposes only.*
+**Disclaimer:** This project is developed for educational, research and portfolio purposes only. It is not a substitute for professional medical, financial or healthcare management advice.
