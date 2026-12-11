@@ -438,3 +438,5 @@ ArogyaArth is an educational AI application developed for research, learning and
 Users should verify healthcare information, treatment costs and government scheme eligibility with authorised providers and official sources.
 
 **Project Status:** Educational Prototype | Healthcare Affordability | AI Application Evaluation
+**typescript**
+const PORT = Number(process.env.PORT) || 3000;
